@@ -173,25 +173,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.phonely.ai/)
 - [Documentation](https://docs.phonely.ai)
 - [Getting started](https://docs.phonely.ai/get-started/quick-start)
+- [API reference](https://docs.phonely.ai/api-reference/v1/overview)
+- [Pricing](https://www.phonely.ai/pricing)
+- [Support](https://help.phonely.ai/)
 - [Changelog](https://www.phonely.ai/dev/changelog)
 - [Blog](https://www.phonely.ai/blogs)
-- [Terms of service](https://www.phonely.ai/terms)
-- [Privacy policy](https://www.phonely.ai/privacy)
+- [Terms of service](https://www.phonely.ai/terms-of-service)
+- [Privacy policy](https://www.phonely.ai/privacy-policy)
+- [Status](https://status.phonely.ai/)
 
 ## API Evangelist rating
 
-**Kin Score 38.7** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 39.4** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 57.1 |
-| Contract quality | 69.2 |
+| Discoverability | 64.3 |
+| Contract quality | 76.5 |
 | Contract governance | 13.6 |
-| Operational transparency | 7.9 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 45.2 |
-| Access clarity | 28.9 |
+| Access clarity | 23.4 |
 
-**Agent readiness 24.0** — agent-aware
+**Agent readiness 31.1** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -201,10 +205,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -214,8 +218,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 13.3** — Telecommunications
+**Regulatory alignment 8.6** — Telecommunications
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/phonely/](https://apis.io/providers/phonely/).
 
