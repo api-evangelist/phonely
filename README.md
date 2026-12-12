@@ -72,10 +72,23 @@ Phonely is an AI voice agent platform that answers business phone calls in real 
 
 Everything profiled for Phonely is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/phonely/](https://apis.io/providers/phonely/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (15)
 
-- [Phonely Agents API](https://apis.io/apis/phonely/phonely-agents-api/) — Manage Phonely voice agents programmatically. Retrieve a single agent or list all agents for a user, and update agent configuration including voice,…
 - [Phonely Webhooks API](https://apis.io/apis/phonely/phonely-webhooks-api/) — Receive structured post-call event data from Phonely after each AI voice interaction completes. The Send Call Data post-call workflow action POSTs a JSON…
+- [Phonely Agent Block List API](https://apis.io/apis/phonely/phonely-agent-block-list-api/) — The Agent Block List API from Phonely, for agent block list.
+- [Phonely Agent Documents API](https://apis.io/apis/phonely/phonely-agent-documents-api/) — The Agent Documents API from Phonely, for agent documents.
+- [Phonely Agent Generations API](https://apis.io/apis/phonely/phonely-agent-generations-api/) — The Agent Generations API from Phonely, for agent generations.
+- [Phonely Agent Websites API](https://apis.io/apis/phonely/phonely-agent-websites-api/) — The Agent Websites API from Phonely, for agent websites.
+- [Phonely Calls API](https://apis.io/apis/phonely/phonely-calls-api/) — The Calls API from Phonely, for calls.
+- [Phonely Duplicate Agent API](https://apis.io/apis/phonely/phonely-duplicate-agent-api/) — The Duplicate Agent API from Phonely, for duplicate agent.
+- [Phonely Get Agent API](https://apis.io/apis/phonely/phonely-get-agent-api/) — The Get Agent API from Phonely, for get agent.
+- [Phonely Get Agents API](https://apis.io/apis/phonely/phonely-get-agents-api/) — The Get Agents API from Phonely, for get agents.
+- [Phonely Get Call API](https://apis.io/apis/phonely/phonely-get-call-api/) — The Get Call API from Phonely, for get call.
+- [Phonely Get Orgs API](https://apis.io/apis/phonely/phonely-get-orgs-api/) — The Get Orgs API from Phonely, for get orgs.
+- [Phonely Import Number API](https://apis.io/apis/phonely/phonely-import-number-api/) — The Import Number API from Phonely, for import number.
+- [Phonely List Voices API](https://apis.io/apis/phonely/phonely-list-voices-api/) — The List Voices API from Phonely, for list voices.
+- [Phonely Report Call Error API](https://apis.io/apis/phonely/phonely-report-call-error-api/) — The Report Call Error API from Phonely, for report call error.
+- [Phonely Update Agent API](https://apis.io/apis/phonely/phonely-update-agent-api/) — The Update Agent API from Phonely, for update agent.
 
 ### Published properties
 
